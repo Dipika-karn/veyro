@@ -1,6 +1,8 @@
 
 import { Montserrat, Inter } from "next/font/google";
 import "./globals.css";
+
+import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 
@@ -20,7 +22,6 @@ export const metadata = {
     "Premium video editing for creators, coaches, personal brands, and businesses.",
 };
 
-
 export default function RootLayout({ children }) {
   return (
     <html
@@ -28,11 +29,20 @@ export default function RootLayout({ children }) {
       className={`${montserrat.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+
+        {/* Navbar on every page */}
+        <Navbar />
+
+        {/* Current page content */}
         {children}
+
+        {/* Footer on every page */}
         <Footer />
+
+        {/* Floating WhatsApp button */}
         <WhatsAppButton />
+
       </body>
     </html>
   );
 }
-

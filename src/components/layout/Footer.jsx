@@ -97,10 +97,10 @@ export default function Footer() {
 
         {/* Bottom footer */}
         <div className="flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
-
+{/* 
           <p className="text-xs text-[#94A3B8]">
             © {new Date().getFullYear()} VEYRO. All rights reserved.
-          </p>
+          </p> */}
 
           <a
             href="#"
