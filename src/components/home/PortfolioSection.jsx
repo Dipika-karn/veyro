@@ -14,25 +14,25 @@ const projects = [
   {
     title: "Cinematic Brand Film",
     category: "Promotional",
-    image: "/images/cinematic-brand-film.png",
+    image: "/images/portfolio/cinematic-brand-film.png",
     href: "/portfolio",
   },
   {
     title: "Fitness Reel",
     category: "Short-form",
-    image: "/images/fitness-reel.png",
+    image: "/images/portfolio/fitness-reel.png",
     href: "/portfolio",
   },
   {
     title: "Podcast Edit",
     category: "Podcast",
-    image: "/images/podcast-edit.png",
+    image: "/images/portfolio/podcast-edit.png",
     href: "/portfolio",
   },
   {
     title: "Product Video",
     category: "Brand & Promotional",
-    image: "/images/product-video.png",
+    image: "/images/portfolio/product-video.png",
     href: "/portfolio",
   },
 ];
