@@ -53,7 +53,6 @@ export default function Footer() {
       id="footer"
       className="border-t border-white/10 bg-[#020A14]"
     >
-
       {/* ================================= */}
       {/* MAIN FOOTER CONTENT */}
       {/* ================================= */}
@@ -69,11 +68,9 @@ export default function Footer() {
           <div className="flex flex-col items-center gap-2 lg:items-start">
 
             <Link href="/" className="inline-block">
-
               <span className="font-[family-name:var(--font-montserrat)] text-2xl font-extrabold tracking-wide text-white">
                 VEYRO<span className="text-[#00B4FF]">.</span>
               </span>
-
             </Link>
 
             <p className="text-xs text-[#CBD5E1]">
@@ -130,9 +127,7 @@ export default function Footer() {
                     aria-label={social.name}
                     className="text-white transition-all duration-300 hover:-translate-y-1 hover:text-[#00B4FF]"
                   >
-
                     <Icon size={19} />
-
                   </a>
                 );
 
@@ -172,7 +167,7 @@ export default function Footer() {
           {/* Copyright */}
 
           <p className="text-xs text-[#94A3B8]">
-            © {new Date().getFullYear()} VEYRO. All rights reserved.
+            © 2027 VEYRO. All rights reserved.
           </p>
 
           {/* Legal links */}
