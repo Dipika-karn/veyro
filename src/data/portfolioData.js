@@ -43,4 +43,78 @@ export const projects = [
     image: "/images/portfolio/promotional.jpg",
     duration: "1:52",
   },
+
+    {
+    id: 5,
+    title: "Brand Promotional Film",
+    category: "Promotional",
+    description: "Clean, cinematic visuals for brand storytelling.",
+    image: "/images/portfolio/promotional.jpg",
+    duration: "1:52",
+  },
+
+
+    {
+    id: 6,
+    title: "Brand Promotional Film",
+    category: "Promotional",
+    description: "Clean, cinematic visuals for brand storytelling.",
+    image: "/images/portfolio/promotional.jpg",
+    duration: "1:52",
+  },
+
+    {
+    id: 7,
+    title: "Brand Promotional Film",
+    category: "Promotional",
+    description: "Clean, cinematic visuals for brand storytelling.",
+    image: "/images/portfolio/promotional.jpg",
+    duration: "1:52",
+  },
+
+    {
+    id: 8,
+    title: "Brand Promotional Film",
+    category: "Promotional",
+    description: "Clean, cinematic visuals for brand storytelling.",
+    image: "/images/portfolio/promotional.jpg",
+    duration: "1:52",
+  },
+
+    {
+    id: 9,
+    title: "Brand Promotional Film",
+    category: "Promotional",
+    description: "Clean, cinematic visuals for brand storytelling.",
+    image: "/images/portfolio/promotional.jpg",
+    duration: "1:52",
+  },
+
+    {
+    id: 10,
+    title: "Brand Promotional Film",
+    category: "Promotional",
+    description: "Clean, cinematic visuals for brand storytelling.",
+    image: "/images/portfolio/promotional.jpg",
+    duration: "1:52",
+  },
+
+    {
+    id: 11,
+    title: "Brand Promotional Film",
+    category: "Promotional",
+    description: "Clean, cinematic visuals for brand storytelling.",
+    image: "/images/portfolio/promotional.jpg",
+    duration: "1:52",
+  },
+
+    {
+    id: 12,
+    title: "Brand Promotional Film",
+    category: "Promotional",
+    description: "Clean, cinematic visuals for brand storytelling.",
+    image: "/images/portfolio/promotional.jpg",
+    duration: "1:52",
+  },
+  
 ];

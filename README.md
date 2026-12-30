@@ -1,36 +1,155 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# VEYRO — Creative Video Editing Agency
+
+**Your Vision. Our Edits. Global Reach.**
+
+VEYRO is a creative video editing agency website designed to showcase professional video editing services, highlight creative projects, and help clients connect with the team.
+
+The website focuses on a modern visual experience, responsive layouts, and a clean interface that represents the VEYRO brand.
+
+---
+
+## About the Project
+
+VEYRO is a website project built to present video editing services and creative work through a professional online presence.
+
+The website includes sections for the agency, its services, portfolio, and contact information.
+
+## Features
+
+- Modern and responsive user interface.
+- Custom navigation bar.
+- Hero section with visual branding.
+- Portfolio section to showcase video projects.
+- Services section highlighting editing services.
+- About page introducing the agency.
+- Why Choose Us section.
+- Contact and call-to-action sections.
+- Responsive footer with navigation and social links.
+- Mobile-friendly layouts and interactions.
+
+## Services
+
+- Short-Form Video Editing
+- Long-Form Video Editing
+- Podcast Editing
+- Brand and Promotional Video Editing
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework |
+| React | User interface development |
+| JavaScript | Application logic |
+| Tailwind CSS | Styling and responsive design |
+| React Icons | Social media and interface icons |
+| Git | Version control |
+| GitHub | Source code hosting |
+
+## Project Structure
+
+```text
+veyro/
+│
+├── public/
+│   └── images/
+│
+├── src/
+│   ├── app/
+│   │   ├── about/
+│   │   ├── portfolio/
+│   │   ├── services/
+│   │   ├── contact/
+│   │   ├── layout.js
+│   │   └── page.js
+│   │
+│   └── components/
+│       ├── layout/
+│       │   ├── Navbar.jsx
+│       │   └── Footer.jsx
+│       │
+│       └── home/
+│
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── next.config.js
+└── README.md
+```
+
+*Note: This is an overview of the intended structure. Update it if your actual folders or filenames differ.*
 
 ## Getting Started
 
-First, run the development server:
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Dipika-karn/veyro.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd veyro
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Open in Browser
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Visit:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+http://localhost:3000
+```
 
-## Learn More
+## Available Commands
 
-To learn more about Next.js, take a look at the following resources:
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts development server |
+| `npm run build` | Creates production build |
+| `npm start` | Starts production server |
+| `npm run lint` | Runs linting, if configured |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Design Direction
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The website follows a modern, dark visual identity.
 
-## Deploy on Vercel
+- **Background:** `#020A14`
+- **Primary Blue:** `#00B4FF`
+- **Dark Blue:** `#0077B6`
+- **Surface:** `#061A2F`
+- **Text:** White and light grey
+- **Typography:** Montserrat and Inter
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Status
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Status:** In Development
+
+The website is being developed section by section, with a focus on responsive design, usability, and visual consistency.
+
+## Future Improvements
+
+- Complete portfolio project showcases.
+- Add real client testimonials.
+- Integrate contact form functionality.
+- Add actual social media profile links.
+- Improve SEO and performance.
+- Deploy the production website.
+
+---
+
+**VEYRO — Your Vision. Our Edits. Global Reach.**
