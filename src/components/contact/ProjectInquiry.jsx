@@ -2,7 +2,17 @@
 "use client";
 
 import { useState } from "react";
-import { Send } from "lucide-react";
+import {
+  Send,
+  ArrowRight,
+  Clapperboard,
+  Play,
+  User,
+  Mail,
+  Layers,
+  IndianRupee,
+} from "lucide-react";
+
 import { projectTypes, budgetRanges } from "@/data/contactData";
 
 export default function ProjectInquiry() {
@@ -18,90 +28,119 @@ export default function ProjectInquiry() {
     );
   }
 
+  // Shared input styling
   const inputClass =
-    "mt-2 w-full rounded-xl border border-[#1F4261] bg-[#09192B] px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-[#8293A8] focus:border-[#00B4FF] focus:ring-2 focus:ring-[#00B4FF]/10";
+    "mt-1.5 w-full rounded-lg border border-[#1F4261] bg-[#09192B] px-3 py-2.5 text-sm text-white outline-none transition placeholder:text-[#8293A8] focus:border-[#00B4FF] focus:ring-2 focus:ring-[#00B4FF]/10";
 
-  const labelClass =
-    "text-sm font-semibold text-[#E2E8F0]";
+  const labelClass = "text-xs font-semibold text-[#E2E8F0]";
 
   return (
     <section
       id="project-inquiry"
-      className="relative bg-[#020A14] px-5 py-16 text-white sm:px-8 sm:py-20 lg:px-12 lg:py-24"
+      className="relative overflow-hidden bg-[#020A14] px-4 py-12 text-white sm:px-6 sm:py-16 lg:px-8 lg:py-20"
     >
-      <div className="mx-auto max-w-7xl">
+      {/* Background glow */}
+      <div className="pointer-events-none absolute -left-40 top-10 h-80 w-80 rounded-full bg-[#0077B6]/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-[#00B4FF]/10 blur-[120px]" />
 
-        <div className="grid overflow-hidden rounded-2xl border border-[#00B4FF]/30 bg-gradient-to-br from-[#061A2F] to-[#020A14] shadow-[0_0_35px_rgba(0,180,255,0.06)] lg:grid-cols-[0.8fr_1.5fr]">
+      {/* Main container */}
+      <div className="relative mx-auto max-w-6xl">
+        <div className="grid overflow-hidden rounded-2xl border border-[#00B4FF]/25 bg-[#041426]/95 shadow-[0_0_40px_rgba(0,180,255,0.06)] lg:grid-cols-[0.72fr_1.28fr]">
 
-          {/* ==================================
-              LEFT SIDE - INTRODUCTION
-              ================================== */}
-          <div className="relative flex flex-col justify-between border-b border-white/10 p-6 sm:p-9 lg:border-b-0 lg:border-r lg:p-10">
+          {/* ==========================================
+              LEFT PANEL - INTRODUCTION AND VISUAL
+              ========================================== */}
+          <div className="relative flex flex-col justify-between overflow-hidden border-b border-white/10 p-6 sm:p-8 lg:border-b-0 lg:border-r lg:p-8">
 
-            <div>
-              <span className="text-xs font-semibold tracking-[0.16em] text-[#00B4FF]">
+            {/* Decorative lighting */}
+            <div className="pointer-events-none absolute -left-16 top-0 h-48 w-48 rounded-full bg-[#0077B6]/15 blur-[80px]" />
+
+            <div className="relative z-10">
+              <span className="text-[10px] font-bold tracking-[0.16em] text-[#00B4FF] sm:text-xs">
                 PROJECT INQUIRY
               </span>
 
-              <h2 className="mt-5 font-[family-name:var(--font-montserrat)] text-3xl font-bold leading-tight sm:text-4xl">
+              <h2 className="mt-3 font-[family-name:var(--font-montserrat)] text-2xl font-bold leading-tight sm:text-3xl">
                 Tell Us About
-                <span className="block">
-                  Your Project.
-                </span>
+                <span className="block">Your Project.</span>
               </h2>
 
-              <p className="mt-5 max-w-sm text-sm leading-7 text-[#CBD5E1]">
-                Fill out the form with a few details about
-                your project. We'll review your requirements
-                and get back to you.
+              <p className="mt-3 max-w-xs text-xs leading-6 text-[#CBD5E1] sm:text-sm">
+                Fill out the form below and we'll get back to you
+                with the next steps for your project.
               </p>
+
+              {/* Small accent line */}
+              <div className="mt-4 h-[2px] w-12 rounded-full bg-gradient-to-r from-[#00B4FF] to-transparent" />
             </div>
 
-            {/* Decorative visual */}
-            <div className="relative mt-8 hidden h-48 w-full items-center justify-center lg:flex">
-              <div className="absolute h-36 w-36 rounded-full bg-[#0077B6]/20 blur-3xl" />
+            {/* Cinematic clapperboard illustration */}
+            <div className="relative mx-auto mt-7 flex h-40 w-full max-w-xs items-center justify-center sm:h-44 lg:mt-4 lg:h-48">
 
-              <div className="relative flex h-28 w-28 items-center justify-center rounded-3xl border border-[#00B4FF]/30 bg-[#09192B] shadow-[0_0_35px_rgba(0,180,255,0.12)]">
-                <svg
-                  viewBox="0 0 24 24"
-                  className="h-14 w-14 text-[#00B4FF]"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.3"
-                >
-                  <rect x="3" y="6" width="13" height="12" rx="2" />
-                  <path d="m16 10 5-3v10l-5-3" />
-                  <path d="m8 10 4 2-4 2z" fill="currentColor" />
-                </svg>
+              {/* Blue glow */}
+              <div className="absolute h-32 w-32 rounded-full bg-[#0077B6]/20 blur-3xl" />
+
+              {/* Blue orbit */}
+              <div className="absolute h-16 w-52 rotate-[-12deg] rounded-[50%] border border-[#00B4FF]/80 shadow-[0_0_18px_rgba(0,180,255,0.35)]" />
+
+              {/* Illustration card */}
+              <div className="relative flex h-28 w-36 -rotate-6 flex-col items-center justify-center rounded-xl border border-[#00B4FF]/40 bg-gradient-to-br from-[#0B2945] to-[#020A14] shadow-[0_10px_35px_rgba(0,0,0,0.4)]">
+
+                {/* Clapperboard top */}
+                <div className="absolute -top-3 left-1 h-5 w-[calc(100%-8px)] -rotate-3 overflow-hidden rounded-t-md border border-white/20 bg-[#DCE7F0]">
+                  <div className="flex h-full">
+                    <span className="h-full w-5 -skew-x-[30deg] bg-[#071525]" />
+                    <span className="h-full w-5 -skew-x-[30deg] bg-[#DCE7F0]" />
+                    <span className="h-full w-5 -skew-x-[30deg] bg-[#071525]" />
+                    <span className="h-full w-5 -skew-x-[30deg] bg-[#DCE7F0]" />
+                    <span className="h-full w-5 -skew-x-[30deg] bg-[#071525]" />
+                  </div>
+                </div>
+
+                <Clapperboard
+                  size={34}
+                  strokeWidth={1.3}
+                  className="text-[#00B4FF]"
+                />
+
+                <div className="mt-2 flex h-7 w-7 items-center justify-center rounded-full border border-[#00B4FF]/40 bg-[#00B4FF]/10">
+                  <Play size={12} fill="currentColor" className="ml-0.5 text-[#00B4FF]" />
+                </div>
               </div>
             </div>
-
           </div>
 
-          {/* ==================================
-              RIGHT SIDE - FORM
-              ================================== */}
-          <div className="p-6 sm:p-9 lg:p-10">
+          {/* ==========================================
+              RIGHT PANEL - INQUIRY FORM
+              ========================================== */}
+          <div className="p-5 sm:p-7 lg:p-8">
 
-            <form onSubmit={handleSubmit} className="space-y-6">
+            <form onSubmit={handleSubmit} className="space-y-4">
 
               {/* Name and email */}
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
 
                 <div>
                   <label htmlFor="fullName" className={labelClass}>
                     Your Name *
                   </label>
 
-                  <input
-                    id="fullName"
-                    name="fullName"
-                    type="text"
-                    autoComplete="name"
-                    required
-                    placeholder="Enter your name"
-                    className={inputClass}
-                  />
+                  <div className="relative">
+                    <User
+                      size={15}
+                      className="absolute left-3 top-1/2 -translate-y-1/2 text-[#8293A8]"
+                    />
+
+                    <input
+                      id="fullName"
+                      name="fullName"
+                      type="text"
+                      autoComplete="name"
+                      required
+                      placeholder="Enter your name"
+                      className={`${inputClass} pl-9`}
+                    />
+                  </div>
                 </div>
 
                 <div>
@@ -109,17 +148,23 @@ export default function ProjectInquiry() {
                     Email Address *
                   </label>
 
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    autoComplete="email"
-                    required
-                    placeholder="you@example.com"
-                    className={inputClass}
-                  />
-                </div>
+                  <div className="relative">
+                    <Mail
+                      size={15}
+                      className="absolute left-3 top-1/2 -translate-y-1/2 text-[#8293A8]"
+                    />
 
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      autoComplete="email"
+                      required
+                      placeholder="you@example.com"
+                      className={`${inputClass} pl-9`}
+                    />
+                  </div>
+                </div>
               </div>
 
               {/* Project type */}
@@ -128,23 +173,30 @@ export default function ProjectInquiry() {
                   Project Type *
                 </label>
 
-                <select
-                  id="projectType"
-                  name="projectType"
-                  required
-                  defaultValue=""
-                  className={`${inputClass} cursor-pointer`}
-                >
-                  <option value="" disabled>
-                    Select project type
-                  </option>
+                <div className="relative">
+                  <Layers
+                    size={15}
+                    className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[#8293A8]"
+                  />
 
-                  {projectTypes.map((type) => (
-                    <option key={type} value={type} className="bg-[#09192B]">
-                      {type}
+                  <select
+                    id="projectType"
+                    name="projectType"
+                    required
+                    defaultValue=""
+                    className={`${inputClass} cursor-pointer pl-9`}
+                  >
+                    <option value="" disabled>
+                      Select project type
                     </option>
-                  ))}
-                </select>
+
+                    {projectTypes.map((type) => (
+                      <option key={type} value={type} className="bg-[#09192B]">
+                        {type}
+                      </option>
+                    ))}
+                  </select>
+                </div>
               </div>
 
               {/* Budget */}
@@ -153,22 +205,29 @@ export default function ProjectInquiry() {
                   Budget (Optional)
                 </label>
 
-                <select
-                  id="budget"
-                  name="budget"
-                  defaultValue=""
-                  className={`${inputClass} cursor-pointer`}
-                >
-                  <option value="" disabled>
-                    Select your budget range
-                  </option>
+                <div className="relative">
+                  <IndianRupee
+                    size={15}
+                    className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[#8293A8]"
+                  />
 
-                  {budgetRanges.map((budget) => (
-                    <option key={budget} value={budget} className="bg-[#09192B]">
-                      {budget}
+                  <select
+                    id="budget"
+                    name="budget"
+                    defaultValue=""
+                    className={`${inputClass} cursor-pointer pl-9`}
+                  >
+                    <option value="" disabled>
+                      Select your budget range
                     </option>
-                  ))}
-                </select>
+
+                    {budgetRanges.map((budget) => (
+                      <option key={budget} value={budget} className="bg-[#09192B]">
+                        {budget}
+                      </option>
+                    ))}
+                  </select>
+                </div>
               </div>
 
               {/* Project details */}
@@ -181,45 +240,47 @@ export default function ProjectInquiry() {
                   id="details"
                   name="details"
                   required
-                  rows={5}
-                  placeholder="Tell us about your video, requirements, quantity and timeline..."
-                  className={`${inputClass} min-h-36 resize-y`}
+                  rows={4}
+                  placeholder="Tell us about your project..."
+                  className={`${inputClass} min-h-28 resize-y`}
                 />
               </div>
 
-              {/* Submit */}
+              {/* Submit button */}
               <button
                 type="submit"
-                className="group flex w-full items-center justify-center gap-3 rounded-full bg-gradient-to-r from-[#0077FF] to-[#00B4FF] px-6 py-4 text-sm font-bold text-white shadow-lg shadow-[#0077FF]/15 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[#00B4FF]/25 focus:outline-none focus:ring-2 focus:ring-[#00B4FF] focus:ring-offset-2 focus:ring-offset-[#020A14]"
+                className="group flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#0077FF] to-[#00B4FF] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-[#0077FF]/15 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[#00B4FF]/25 focus:outline-none focus:ring-2 focus:ring-[#00B4FF] focus:ring-offset-2 focus:ring-offset-[#020A14]"
               >
-                <Send size={17} />
+                <Send size={15} />
 
                 Send Project Inquiry
 
-                <span className="transition-transform duration-300 group-hover:translate-x-1">
-                  →
-                </span>
+                <ArrowRight
+                  size={17}
+                  className="transition-transform duration-300 group-hover:translate-x-1"
+                />
               </button>
 
               {/* Form status */}
               {formStatus && (
                 <p
                   role="status"
-                  className="rounded-lg border border-[#00B4FF]/30 bg-[#00B4FF]/5 p-3 text-sm leading-6 text-[#CBD5E1]"
+                  className="rounded-lg border border-[#00B4FF]/30 bg-[#00B4FF]/5 p-3 text-xs leading-5 text-[#CBD5E1]"
                 >
                   {formStatus}
                 </p>
               )}
 
-              <p className="text-center text-xs text-[#8293A8]">
+              <p className="text-center text-[10px] leading-5 text-[#8293A8] sm:text-xs">
                 Your information will only be used to respond to your inquiry.
               </p>
-
             </form>
           </div>
-
         </div>
       </div>
+
+      {/* Bottom accent */}
+      <div className="pointer-events-none absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-[#00B4FF]/40 to-transparent" />
     </section>
   );
 }

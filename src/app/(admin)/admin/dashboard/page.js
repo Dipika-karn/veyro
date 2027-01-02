@@ -1,5 +1,8 @@
 
+
 export default function DashboardPage() {
+
+
   return (
     <div className="space-y-8">
 
@@ -13,6 +16,10 @@ export default function DashboardPage() {
           Here is what's happening with your VEYRO workspace.
         </p>
       </div>
+
+
+
+
 
       {/* Statistics Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">

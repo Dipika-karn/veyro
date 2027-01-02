@@ -22,13 +22,13 @@ export default function AdminLayout({ children }) {
   };
 
   return (
-    <div className="min-h-screen bg-[#020A14] text-white">
+    <div className="min-h-screen bg-[#020A14] text-white flex">
 
       {/* Desktop Sidebar */}
       <AdminSidebar />
 
       {/* Main Content Area */}
-      <div className="min-h-screen lg:ml-64">
+      <div className="flex-1 min-w-0 py-3.5">
 
         {/* Dashboard Header */}
         <AdminHeader onMenuClick={handleOpenMenu} />

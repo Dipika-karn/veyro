@@ -2,6 +2,8 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
+
 import {
   FaEnvelope,
   FaLock,
@@ -13,7 +15,6 @@ import {
   FaRocket,
   FaArrowRight,
   FaShieldAlt,
-  FaPlay,
 } from "react-icons/fa";
 
 export default function AdminLoginPage() {
@@ -107,8 +108,26 @@ export default function AdminLoginPage() {
         ============================== */}
         <section className="relative hidden min-h-[850px] w-1/2 overflow-hidden border-r border-white/5 lg:flex lg:flex-col">
 
-          {/* Background effects */}
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_40%,rgba(0,119,255,0.22),transparent_55%)]" />
+          {/* Background workspace image */}
+          <div className="absolute inset-0">
+            <Image
+              src="/images/admin/admin-workspace.png"
+              alt="Video editing workspace"
+              fill
+              priority
+              className="object-cover object-center"
+              sizes="50vw"
+            />
+          </div>
+
+          {/* Dark overlay for text readability */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#020A14]/85 via-[#020A14]/55 to-[#020A14]/75" />
+
+          {/* Additional dark overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-[#020A14]/90 via-transparent to-[#020A14]/35" />
+
+          {/* Blue lighting effects */}
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_40%,rgba(0,119,255,0.20),transparent_60%)]" />
 
           <div className="absolute -left-40 bottom-0 h-96 w-96 rounded-full bg-[#0077B6]/20 blur-[120px]" />
 
@@ -127,88 +146,26 @@ export default function AdminLoginPage() {
             </a>
           </div>
 
-          {/* Workspace visual */}
-          <div className="absolute inset-x-0 top-[18%] mx-auto flex h-[370px] max-w-2xl items-center justify-center px-10">
-
-            <div className="absolute h-72 w-72 rounded-full bg-blue-600/20 blur-[100px]" />
-
-            {/* Editing monitor */}
-            <div className="relative z-10 w-full max-w-[510px] -rotate-2 rounded-xl border border-[#00B4FF]/40 bg-[#061A2F] p-3 shadow-[0_0_60px_rgba(0,180,255,0.18)]">
-
-              <div className="mb-3 flex items-center justify-between border-b border-white/10 pb-2">
-                <div className="flex gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-red-400" />
-                  <span className="h-2 w-2 rounded-full bg-yellow-400" />
-                  <span className="h-2 w-2 rounded-full bg-green-400" />
-                </div>
-
-                <span className="text-[9px] tracking-widest text-slate-400">
-                  VEYRO CREATIVE STUDIO
-                </span>
-
-                <FaPlay className="text-[10px] text-[#00B4FF]" />
-              </div>
-
-              {/* Video preview */}
-              <div className="relative flex aspect-video items-center justify-center overflow-hidden rounded-md bg-gradient-to-br from-[#0A2D55] via-[#07518A] to-[#020A14]">
-
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_30%,rgba(0,180,255,0.45),transparent_40%)]" />
-
-                <div className="absolute bottom-0 left-0 h-24 w-full bg-gradient-to-t from-black/70 to-transparent" />
-
-                <div className="relative z-10 flex flex-col items-center">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-full border border-white/50 bg-white/10 backdrop-blur">
-                    <FaPlay className="ml-1 text-xl text-white" />
-                  </div>
-
-                  <p className="mt-3 text-xs font-semibold tracking-[0.2em] text-white/80">
-                    CREATIVE IN MOTION
-                  </p>
-                </div>
-              </div>
-
-              {/* Editing timeline */}
-              <div className="mt-3 space-y-2">
-                <div className="flex h-3 gap-1">
-                  <div className="w-[25%] rounded-sm bg-[#0077B6]" />
-                  <div className="w-[35%] rounded-sm bg-[#00B4FF]" />
-                  <div className="w-[20%] rounded-sm bg-blue-700" />
-                  <div className="flex-1 rounded-sm bg-[#075985]" />
-                </div>
-
-                <div className="flex h-3 gap-1">
-                  <div className="w-[40%] rounded-sm bg-[#075985]" />
-                  <div className="w-[25%] rounded-sm bg-cyan-500" />
-                  <div className="flex-1 rounded-sm bg-blue-800" />
-                </div>
-              </div>
-            </div>
-
-            {/* Floating play icon */}
-            <div className="absolute right-4 top-5 flex h-16 w-16 items-center justify-center rounded-full border border-[#00B4FF]/50 bg-[#00B4FF]/10 text-2xl text-[#00B4FF] shadow-[0_0_30px_rgba(0,180,255,0.3)]">
-              <FaPlay className="ml-1" />
-            </div>
-          </div>
-
           {/* Welcome content */}
-          <div className="relative z-10 mt-auto px-12 pb-16 xl:px-16">
+          <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-12 text-center xl:px-16">
 
-            <h2 className="max-w-xl text-4xl font-extrabold leading-tight xl:text-5xl">
+            <h2 className="max-w-xl text-center text-4xl font-extrabold leading-tight xl:text-5xl">
               Welcome to
               <span className="mt-1 block">
                 <span className="text-[#00B4FF]">VEYRO</span> Admin
               </span>
             </h2>
 
-            <p className="mt-5 max-w-lg text-base leading-8 text-[#CBD5E1] xl:text-lg">
+            <p className="mt-5 max-w-lg text-center text-base leading-8 text-[#CBD5E1] xl:text-lg">
               Manage your projects, clients and content
               from one powerful dashboard.
             </p>
 
-            <div className="mt-7 h-1 w-20 rounded-full bg-[#00B4FF]" />
+            {/* Accent line */}
+            <div className="mx-auto mt-7 h-1 w-20 rounded-full bg-[#00B4FF]" />
 
             {/* Feature highlights */}
-            <div className="mt-12 grid grid-cols-4 gap-4">
+            <div className="mt-12 grid w-full max-w-2xl grid-cols-4 gap-4">
 
               <Feature
                 icon={<FaChartBar />}
@@ -253,10 +210,10 @@ export default function AdminLoginPage() {
           <div className="pointer-events-none absolute bottom-0 left-0 h-80 w-80 rounded-full bg-[#00B4FF]/10 blur-[120px]" />
 
           {/* Login card */}
-          <div className="relative z-10 w-full max-w-[530px] rounded-2xl border border-[#00B4FF]/40 bg-[#061A2F]/50 px-6 py-10 shadow-[0_0_50px_rgba(0,119,182,0.12)] backdrop-blur-xl sm:px-10 sm:py-12 lg:px-12">
+          <div className="relative z-10 w-full max-w-[530px] rounded-2xl border border-[#00B4FF]/40 bg-[#061A2F]/50 px-5 py-7 shadow-[0_0_50px_rgba(0,119,182,0.12)] backdrop-blur-xl sm:px-10 sm:py-10 lg:px-12 lg:py-12">
 
             {/* Mobile brand */}
-            <div className="mb-8 text-center lg:hidden">
+            <div className="mb-5 text-center lg:hidden">
               <h1 className="text-3xl font-extrabold tracking-[0.08em]">
                 V<span className="text-[#00B4FF]">E</span>YRO
               </h1>
@@ -270,12 +227,12 @@ export default function AdminLoginPage() {
             <div className="text-center">
 
               <div className="mx-auto flex h-16 w-16 items-center justify-center">
-                <span className="bg-gradient-to-br from-[#00B4FF] to-[#0077B6] bg-clip-text text-7xl font-black text-transparent">
+                <span className="bg-gradient-to-br from-[#00B4FF] to-[#0077B6] bg-clip-text text-6xl font-black text-transparent sm:text-7xl">
                   V
                 </span>
               </div>
 
-              <h2 className="mt-4 font-[family-name:var(--font-montserrat)] text-3xl font-extrabold sm:text-4xl">
+              <h2 className="mt-2 font-[family-name:var(--font-montserrat)] text-2xl font-extrabold sm:mt-4 sm:text-4xl">
                 Admin Login
               </h2>
 
@@ -292,7 +249,7 @@ export default function AdminLoginPage() {
             <form
               onSubmit={handleSubmit}
               noValidate
-              className="mt-9 space-y-5"
+              className="mt-6 space-y-4 sm:mt-9 sm:space-y-5"
             >
 
               {/* Email input */}
@@ -301,11 +258,13 @@ export default function AdminLoginPage() {
                   Email address
                 </label>
 
-                <div className={`flex h-[66px] items-center gap-4 rounded-2xl border bg-[#020A14]/60 px-5 transition focus-within:ring-2 focus-within:ring-[#00B4FF]/10 ${
-                  errors.email
-                    ? "border-red-400"
-                    : "border-[#1E4B77] focus-within:border-[#00B4FF]"
-                }`}>
+                <div
+                  className={`flex h-[66px] items-center gap-4 rounded-2xl border bg-[#020A14]/60 px-5 transition focus-within:ring-2 focus-within:ring-[#00B4FF]/10 ${
+                    errors.email
+                      ? "border-red-400"
+                      : "border-[#1E4B77] focus-within:border-[#00B4FF]"
+                  }`}
+                >
 
                   <FaEnvelope className="shrink-0 text-xl text-[#CBD5E1]" />
 
@@ -317,14 +276,18 @@ export default function AdminLoginPage() {
                     value={email}
                     onChange={(e) => {
                       setEmail(e.target.value);
+
                       setErrors((prev) => ({
                         ...prev,
                         email: "",
                       }));
+
                       setNotice("");
                     }}
                     aria-invalid={Boolean(errors.email)}
-                    aria-describedby={errors.email ? "email-error" : undefined}
+                    aria-describedby={
+                      errors.email ? "email-error" : undefined
+                    }
                     className="h-full w-full bg-transparent text-sm text-white outline-none placeholder:text-slate-400 sm:text-base"
                   />
 
@@ -347,11 +310,13 @@ export default function AdminLoginPage() {
                   Password
                 </label>
 
-                <div className={`flex h-[66px] items-center gap-4 rounded-2xl border bg-[#020A14]/60 px-5 transition focus-within:ring-2 focus-within:ring-[#00B4FF]/10 ${
-                  errors.password
-                    ? "border-red-400"
-                    : "border-[#1E4B77] focus-within:border-[#00B4FF]"
-                }`}>
+                <div
+                  className={`flex h-[66px] items-center gap-4 rounded-2xl border bg-[#020A14]/60 px-5 transition focus-within:ring-2 focus-within:ring-[#00B4FF]/10 ${
+                    errors.password
+                      ? "border-red-400"
+                      : "border-[#1E4B77] focus-within:border-[#00B4FF]"
+                  }`}
+                >
 
                   <FaLock className="shrink-0 text-xl text-[#CBD5E1]" />
 
@@ -363,14 +328,18 @@ export default function AdminLoginPage() {
                     value={password}
                     onChange={(e) => {
                       setPassword(e.target.value);
+
                       setErrors((prev) => ({
                         ...prev,
                         password: "",
                       }));
+
                       setNotice("");
                     }}
                     aria-invalid={Boolean(errors.password)}
-                    aria-describedby={errors.password ? "password-error" : undefined}
+                    aria-describedby={
+                      errors.password ? "password-error" : undefined
+                    }
                     className="h-full w-full bg-transparent text-sm text-white outline-none placeholder:text-slate-400 sm:text-base"
                   />
 
@@ -378,9 +347,7 @@ export default function AdminLoginPage() {
                     type="button"
                     onClick={() => setShowPassword((prev) => !prev)}
                     aria-label={
-                      showPassword
-                        ? "Hide password"
-                        : "Show password"
+                      showPassword ? "Hide password" : "Show password"
                     }
                     className="shrink-0 text-lg text-slate-400 transition hover:text-[#00B4FF]"
                   >
@@ -438,7 +405,7 @@ export default function AdminLoginPage() {
               <button
                 type="submit"
                 disabled={isLoading}
-                className="group flex h-[68px] w-full items-center justify-center gap-4 rounded-2xl bg-gradient-to-r from-[#006EFF] to-[#00B4FF] text-base font-bold text-white shadow-[0_8px_30px_rgba(0,119,255,0.2)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_12px_35px_rgba(0,180,255,0.3)] disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:translate-y-0 sm:text-lg"
+               className="group flex h-[52px] w-full items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-[#006EFF] to-[#00B4FF] text-sm font-bold text-white shadow-[0_8px_30px_rgba(0,119,255,0.2)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_12px_35px_rgba(0,180,255,0.3)] disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:translate-y-0 sm:h-[58px] sm:rounded-2xl sm:text-base"
               >
 
                 {isLoading ? (
